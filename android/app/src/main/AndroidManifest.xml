@@ -1,8 +1,12 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 添加网络权限，Release 包必须显式声明，否则无法联网 -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
     <application
         android:label="huangguo_vip"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:usesCleartextTraffic="true">
         <activity
             android:name=".MainActivity"
             android:exported="true"
